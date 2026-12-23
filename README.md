@@ -17,9 +17,9 @@
 I'm a data platform architect with **21 years** designing, building, and governing
 enterprise-scale data platforms for global financial institutions. I build **reliable batch
 and streaming data platforms** — and the data-quality, observability, infrastructure, and
-self-service tooling around them. My day job is enterprise financial data (currently
-**Bloomberg**; previously **Credit Suisse, Wells Fargo, HPE, Cox Automotive, Franklin
-Templeton**), where correctness, lineage, validation, and regulatory confidence are the whole game.
+self-service tooling around them. My day job is enterprise data platforms (currently **Johnson & Johnson** as Databricks
+Architect Consultant; previously **Bloomberg, Credit Suisse, Wells Fargo, HPE, Cox Automotive,
+Franklin Templeton**), where correctness, lineage, validation, and regulatory confidence are the whole game.
 
 I'm a **hands-on engineer first** — I design, build, and ship production code every day, and the
 repos below are the public proof. I also bring the wider range when the role calls for it: setting
@@ -106,7 +106,8 @@ flowchart TB
 
 | Role | Organization | When |
 |---|---|---|
-| Senior Engineer (→ from Consultant) | **Bloomberg L.P.** — Skillman, NJ | Nov 2022 – Present |
+| Databricks Architect Consultant | **Johnson & Johnson** (via SLIQ) — Raritan, NJ | Sep 2026 – Present |
+| Senior Engineer (→ from Consultant) | **Bloomberg L.P.** — Skillman, NJ | Nov 2022 – Jul 2026 |
 | Snowflake Architect Consultant | **Cox Automotive** (via SLIQ) | Dec 2021 – Oct 2022 |
 | Snowflake Architect Consultant | **Hewlett Packard Enterprise** (via SLIQ) | Dec 2020 – Dec 2021 |
 | Senior Data Engineer Consultant | **Wells Fargo Bank** (via SLIQ) | Sep 2018 – Dec 2020 |
@@ -118,6 +119,7 @@ flowchart TB
 
 **Selected highlights**
 
+- **Johnson & Johnson** — own data architecture and technical roadmap for ETL and data-quality initiatives on Azure Databricks (Spark, Delta Lake, Autoloader, Structured Streaming, Delta Live Tables), with Unity Catalog governance, least-privilege access, metadata standards, and pipeline-health observability.
 - **Bloomberg** — architected an enterprise data-validation platform (Great Expectations across PostgreSQL, Snowflake, Kafka, S3) that **cut data incidents ~60%** and held **>95% validation pass rates** on critical financial datasets; consolidated legacy contracts into Snowflake, cutting ETL time 15%.
 - **Wells Fargo** — owned ETL architecture across **9 regulated financial data domains** (trades, sensitivities, positions, collateral, counterparty…) for a Dodd-Frank / FDIC program; defined the modeling and data-quality patterns delivery teams built to.
 - **Credit Suisse** — MDM &amp; data-quality lead for a global credit-risk platform ingesting **3M+ trades/day from 300+ feeds**, running a **13-engineer** team and the reference-data governance model.
