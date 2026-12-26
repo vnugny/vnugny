@@ -1,6 +1,6 @@
 <h1 align="center">Venu Kurella</h1>
 <p align="center">
-  <b>Senior / Staff / Principal Data Engineer &nbsp;·&nbsp; Data Platform Architect</b><br/>
+  <b>Principal / Staff Data Engineer &nbsp;·&nbsp; Data Platform Architect</b><br/>
   Financial services &amp; capital markets · 21 years building enterprise data platforms
 </p>
 <p align="center">
@@ -26,7 +26,7 @@ repos below are the public proof. I also bring the wider range when the role cal
 data-engineering standards, owning architecture across teams, mentoring, and leading teams of up
 to **13 engineers** through multi-year data-modernization programs across regulated data domains —
 trades, sensitivities, positions, collateral, counterparty, securities, and regulatory reporting.
-Senior IC, tech lead, or staff scope: I own the problem end to end and ship it.
+Principal / Staff scope — architecture, standards, and influence across teams: I own the problem end to end and ship it.
 
 The through-line in my work: I don't just ship one-off pipelines. I build **reliable data
 products, reusable engineering patterns, and platform capabilities** that make other teams faster
@@ -41,7 +41,7 @@ while improving trust, governance, and operating discipline.
 
 ## 🎯 Open to
 
-**Senior / Staff / Principal Data Engineer** (IC or lead), **Data Platform Architect**, and
+**Principal / Staff Data Engineer** first, then Senior (IC or lead), **Data Platform Architect**, and
 **Data Quality / Platform Lead** roles — remote or NJ/NYC metro. Happy to talk data platforms, streaming, data quality, or financial-data
 systems. Reach me at **venugkurella@gmail.com**, **venukurella@gmail.com**, or **vnugny@gmail.com**.
 
@@ -59,6 +59,16 @@ return attribution, and a constraint / cost / Black-Litterman optimizer — with
 **cross-checked against QuantLib (the engine ORE is built on) to machine precision**.
 
 `MCP (Anthropic)` · `Risk · VaR/CVaR` · `Attribution` · `Black-Litterman` · `QuantLib-validated` · `Python` · `Streamlit`
+
+## Stewardix — independent product in development
+
+**[stewardix.com](https://stewardix.com)** · sample data · seeking design partners
+
+An independent data-governance product I am building: evidence packs that trace a reported
+number back to its source, rules, and checks, so regulated institutions can answer examiner
+questions with proof. Honest stage: in development, running on sample data only, seeking
+design partners. Not yet a registered company; no customers or revenue yet. Independent of
+Johnson & Johnson.
 
 ## Modern Data Platform Portfolio
 
