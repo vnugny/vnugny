@@ -5,6 +5,7 @@
 </p>
 <p align="center">
   <a href="https://vnugny.github.io">🌐 Portfolio site</a> ·
+  <a href="https://vnugny.github.io/resume.html">Résumé</a> ·
   <a href="https://www.linkedin.com/in/venu-gopal-kurella-79094617/">LinkedIn</a> ·
   <a href="#lets-talk">Contact</a> ·
   <a href="#experience">Experience</a>
@@ -43,7 +44,7 @@ while improving trust, governance, and operating discipline.
 
 **Principal / Staff Data Engineer** first, then Senior (IC or lead), **Data Platform Architect**, and
 **Data Quality / Platform Lead** roles — remote or NJ/NYC metro. Happy to talk data platforms, streaming, data quality, or financial-data
-systems. Reach me at **venugkurella@gmail.com**, **venukurella@gmail.com**, or **vnugny@gmail.com**.
+systems. Reach me at **venukurella@gmail.com**.
 
 ## 🚀 Flagship — Quants, a live AI-native risk engine
 
@@ -52,7 +53,7 @@ systems. Reach me at **venugkurella@gmail.com**, **venukurella@gmail.com**, or *
 A financial risk-analytics platform I designed, built, deployed, and operate end-to-end. Ask risk
 questions in plain English and get institutional-grade analytics back — Quants connects real risk
 models (VaR/CVaR, factor risk, stress testing, portfolio optimization, options Greeks) to a large
-language model via Anthropic's **Model Context Protocol**, exposing **48 analytics tools** alongside
+language model via Anthropic's **Model Context Protocol**, exposing **54 analytics tools** alongside
 a **12-tab** interactive dashboard and an ML / forecasting / regime layer. It now includes a full
 **buy-side risk workbench** — benchmark-relative risk (tracking error, active exposures), risk &
 return attribution, and a constraint / cost / Black-Litterman optimizer — with its analytics core
@@ -137,7 +138,7 @@ flowchart TB
 
 ## Technical skills
 
-**Data platforms** Snowflake · Redshift · Delta Lake / lakehouse · ClickHouse · Trino · PostgreSQL · Oracle · Teradata
+**Data platforms** Databricks (Unity Catalog, Delta Live Tables) · Snowflake · Redshift · Delta Lake / lakehouse · ClickHouse · Trino · PostgreSQL · Oracle · Teradata
 **Processing & orchestration** Apache Spark / PySpark · Spark Structured Streaming · Kafka · dbt · Airflow
 **Quality & governance** Great Expectations · OpenLineage · Informatica IDQ/MDM · lineage · anomaly detection · SLA monitoring · reconciliation
 **Platform & infra** Terraform · Docker / Compose · AWS (S3, MSK, EMR, Glue, Redshift) · FastAPI · Click · GitHub Actions / CI-CD
@@ -153,10 +154,10 @@ flowchart TB
 
 I'm always glad to talk data platforms, streaming, data quality, or financial-data systems.
 
-- 📧 **venugkurella@gmail.com** · **venukurella@gmail.com** · **vnugny@gmail.com**
-- ☎️ **(732) 610-4341** · **(223) 237-7457**
+- 📧 **venukurella@gmail.com**
+- ☎️ **(732) 610-4341**
 - 💼 **[LinkedIn](https://www.linkedin.com/in/venu-gopal-kurella-79094617/)**
 - 🌐 **[vnugny.github.io](https://vnugny.github.io)**
 - 💻 **[github.com/vnugny](https://github.com/vnugny)**
 
-<sub>Detailed resume available on request.</sub>
+<sub>Full résumé: [vnugny.github.io/resume.html](https://vnugny.github.io/resume.html)</sub>
